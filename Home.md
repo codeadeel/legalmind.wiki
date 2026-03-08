@@ -1,6 +1,3 @@
-Welcome to the legalmind wiki!
-# LegalMind Wiki
-
 Welcome to the LegalMind wiki. LegalMind is a self-hosted Retrieval-Augmented Generation (RAG) system that lets lawyers and legal professionals upload PDF documents and ask natural-language questions, receiving precise answers with exact source citations — powered entirely by OpenAI and running locally via Docker.
 
 ---
