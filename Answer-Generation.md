@@ -1,5 +1,3 @@
-# Answer Generation
-
 Answer generation is the final stage of the query pipeline. It takes the top-5 reranked chunks and produces a cited, grounded answer using GPT-4o-mini.
 
 **File:** `backend/generation/llm.py`
